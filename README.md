@@ -8,22 +8,6 @@ Built as a full-stack project by a first-year engineering student. No frameworks
 
 ---
 
-## 🚀 Live Demo
-
-> 🔗 _Coming soon after deployment in Phase 7_
-
----
-
-## 📸 Screenshots
-
-> _Add screenshots here after completing Phase 6 polish_
-
-| Login Page | Main App | Dashboard |
-|---|---|---|
-| `screenshot-login.png` | `screenshot-app.png` | `screenshot-dashboard.png` |
-
----
-
 ## 💡 What It Does
 
 | User | How It Helps |
@@ -194,28 +178,9 @@ PORT=5000
 
 `HTML5` · `CSS3` · `Flexbox & Grid` · `Glassmorphism UI` · `JavaScript DOM` · `Fetch API` · `Web Speech API` · `Node.js` · `Express.js` · `REST APIs` · `Groq API` · `Web Scraping` · `Firebase Auth` · `Firestore` · `Git & GitHub` · `Vercel` · `Railway` · `GSAP Animations`
 
----
-
-## 👑 Golden Rules
-```
-🧠  Understand every line before moving to the next.
-⌨️  Type the code yourself — never copy paste blindly.
-🔧  Break things. Fix things. That is how you learn.
-🔍  Google every error message — this is a real developer skill.
-📦  Commit to GitHub after every phase completes.
-🤝  If stuck for more than 30 minutes — ask for help.
-👑  The goal is not just to finish. The goal is to OWN it.
-```
 
 ---
 
 ## 📜 License
 
 MIT — free to use, learn from, and build on.
-
----
-
-<p align="center">
-  <i>"My fear of being mediocre is greater than my fear of dying."</i><br/><br/>
-  <b>Built with 🔥 by a first-year engineer who refused to be average.</b>
-</p>
